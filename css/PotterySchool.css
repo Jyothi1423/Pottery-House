@@ -1,0 +1,437 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    background-image: linear-gradient(to right,#DAE2F8,#D6A4A4);
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,400&family=Inter:wght@300;400&display=swap');
+
+:root {
+    --clay: #4a4540;
+    --terracotta: #a67c52;
+    --linen: #fdfbf9;
+}
+
+/* 1. Sticky Navigation Wrapper */
+.elegant-nav {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    /* background-color: rgba(253, 251, 249, 0.95); Semi-transparent linen */
+    backdrop-filter: blur(10px); /* Elegant blur effect */
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    padding: 1.5rem 0;
+    transition: all 0.3s ease;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* 2. Logo Styling */
+.nav-logo {
+    margin-bottom: 1.5rem;
+}
+
+.nav-logo a {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    letter-spacing: 0.4rem;
+    color: var(--clay);
+    text-decoration: none;
+    font-style: italic;
+}
+
+/* 3. Navigation Links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2.5rem;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--clay);
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.1rem;
+    text-transform: uppercase;
+    position: relative;
+    padding-bottom: 5px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 1px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--terracotta);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after { width: 100%; }
+.nav-links a:hover { color: var(--terracotta); }
+
+/* 4. Utility (Search/Cart) */
+.nav-utility {
+    position: absolute;
+    right: 20px;
+    top: 5px;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.search-box input {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 0.8rem;
+    width: 0; /* Hidden by default, grows on hover */
+    transition: width 0.4s ease;
+}
+
+.search-box:hover input { width: 120px; }
+
+.cart-icon { position: relative; cursor: pointer; }
+.cart-count {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background: var(--terracotta);
+    color: black;
+    font-size: 0.6rem;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 5. Responsive Mobile Menu */
+#nav-check { display: none; }
+.nav-btn { display: none; }
+
+@media (max-width: 768px) {
+    .nav-btn {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        position: absolute;
+        left: 20px;
+        top: 10px;
+    }
+    .nav-btn span { width: 20px; height: 2px; background: var(--clay); }
+    
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        padding: 2rem 0;
+    }
+    
+    #nav-check:checked ~ .nav-links { display: flex; }
+    .nav-logo a { font-size: 1.4rem; }
+}
+
+
+
+/* --- Root Variables & Reset --- */
+:root {
+    --text-dark: #1a1a1a;
+    --text-muted: #555;
+    --accent-red: #ff6b6b;
+    --bg-warm: #fdfaf7;
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+body {
+    background-color: var(--bg-warm);
+    color: var(--text-dark);
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* --- Pottery School Header --- */
+.pottery-school {
+    max-width: 1200px;
+    margin: 80px auto;
+    padding: 0 20px;
+}
+
+.school-intro {
+    max-width: 850px;
+    margin-bottom: 50px;
+}
+
+.school-intro h1 {
+    font-size: 2.5rem;
+    font-weight: 600;
+    margin-bottom: 20px;
+}
+
+.school-intro p {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    color: var(--text-muted);
+}
+
+.school-intro a {
+    color: var(--accent-red);
+    text-decoration: underline;
+}
+
+/* --- Product Grid --- */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* 3 columns like screenshot */
+    gap: 30px;
+}
+
+.product-card {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: inherit;
+}
+
+.image-wrapper {
+    position: relative;
+    aspect-ratio: 1 / 1; /* Makes images square */
+    overflow: hidden;
+    background-color: #eee;
+}
+
+.image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: var(--transition-smooth);
+}
+
+.product-card:hover img {
+    transform: scale(1.05);
+}
+
+/* Quick Add Button Overlay */
+.quick-add {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 15px;
+    background: rgba(255, 255, 255, 0.95);
+    border: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transform: translateY(100%);
+    transition: var(--transition-smooth);
+}
+
+.product-card:not(.sold-out):hover .quick-add {
+    transform: translateY(0);
+}
+
+/* Sold Out Styling */
+.sold-out .image-wrapper img {
+    filter: grayscale(1);
+    opacity: 0.6;
+}
+
+.sold-out-overlay {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    padding: 8px 15px;
+    font-weight: bold;
+    font-size: 0.85rem;
+}
+
+/* Product Titles & Prices */
+.product-info h3 {
+    font-size: 1rem;
+    margin: 15px 0 5px;
+    font-weight: 500;
+}
+
+.product-price {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+}
+
+/* --- Cart Drawer --- */
+.cart-drawer {
+    position: fixed;
+    top: 0;
+    right: -400px;
+    width: 380px;
+    height: 100%;
+    background: white;
+    z-index: 2000;
+    transition: var(--transition-smooth);
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    box-shadow: -5px 0 15px rgba(0,0,0,0.1);
+}
+
+.cart-drawer.open { right: 0; }
+
+#cart-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.4);
+    display: none;
+    z-index: 1999;
+}
+
+#cart-overlay.active { display: block; }
+
+.checkout-btn {
+    width: 100%;
+    padding: 15px;
+    background: var(--text-dark);
+    color: white;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+
+
+
+
+
+.visit-studio {
+    /* background-color: #fdfaf5; Same sand color as your story section */
+    padding: 80px 8% 40px;
+    /* border-top: 1px solid #eee; */
+    font-family: 'Inter', sans-serif;
+}
+
+.studio-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 60px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-title {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: 2rem;
+    color: #2d2d2d;
+    margin-bottom: 30px;
+    letter-spacing: 2px;
+}
+
+.detail-block {
+    margin-bottom: 25px;
+}
+
+h4 {
+    text-transform: uppercase;
+    font-size: 0.75rem;
+    letter-spacing: 3px;
+    color: #e899a1; /* Your signature pink */
+    margin-bottom: 15px;
+}
+
+.studio-details p, .studio-links a, .studio-social p {
+    color: #666;
+    line-height: 1.8;
+    font-size: 0.95rem;
+    text-decoration: none;
+}
+
+.studio-links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.studio-links li {
+    margin-bottom: 12px;
+}
+
+.studio-links a:hover, .email-link:hover {
+    color: #1a1a1a;
+    text-decoration: underline;
+}
+
+.social-icons {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.email-link {
+    font-weight: 600;
+    color: #2d2d2d;
+    text-decoration: none;
+    border-bottom: 1px solid #2d2d2d;
+}
+
+.copyright-bar {
+    margin-top: 80px;
+    padding-top: 30px;
+    border-top: 1px solid #e8e8e8;
+    text-align: center;
+}
+
+.copyright-bar p {
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    color: #999;
+}
+
+/* --- Mobile Responsiveness --- */
+@media (max-width: 900px) {
+    .studio-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .visit-studio {
+        padding: 60px 25px 30px;
+    }
+    .studio-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+    }
+    .social-icons {
+        justify-content: center;
+    }
+}

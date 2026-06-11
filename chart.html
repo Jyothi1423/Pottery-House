@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/chart.css">
+</head>
+<body>
+    <nav class="elegant-nav">
+        <div class="nav-container">
+            <div class="nav-utility">
+                <div class="search-box">
+                    <input type="text" placeholder="Search...">
+                    <span class="icon">🔍</span>
+                </div>
+                <div class="cart-icon">
+                    <span class="icon">🛒</span>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+
+            <div class="nav-logo">
+                <a href="index.html">THE POTTERY HOUSE</a>
+            </div>
+
+            <input type="checkbox" id="nav-check">
+            <label for="nav-check" class="nav-btn">
+                <span></span><span></span><span></span>
+            </label>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Shop.html">Shop</a></li>
+                <li><a href="Collection.html">Pottery Making</a></li>
+                <li><a href="Journal.html">Journal</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <div id="sideCart" class="side-cart">
+    <div class="cart-header">
+        <h2>Cart</h2>
+        <span class="close-btn" onclick="toggleCart()">&times;</span>
+    </div>
+
+    <div id="cartItemsList" class="cart-items">
+        </div>
+
+    <div class="cart-footer">
+        <label for="cart-note">Special instructions:</label>
+        <textarea id="cart-note" rows="3"></textarea>
+        
+        <div class="subtotal-row">
+            <span>Subtotal</span>
+            <span id="subtotal-price">Rs. 0.00</span>
+        </div>
+        <p class="tax-info">Excluding tax & shipping. Orders processed in INR.</p>
+        
+        <button class="checkout-btn">Checkout</button>
+        <button class="view-cart-link">View cart</button>
+    </div>
+</div>
+
+<div id="overlay" class="overlay" onclick="toggleCart()"></div>
+
+
+
+    <section class="visit-studio reveal">
+        <div class="studio-grid">
+            <div class="studio-details">
+                <h2 class="footer-title">The Pottery House</h2>
+                <div class="detail-block">
+                    <h4>Visit the Studio</h4>
+                    <p>122 Coastal Ridge Way, Studio 4<br>Art District, CA 90210</p>
+                </div>
+                <div class="detail-block">
+                    <h4>Hours</h4>
+                    <p>Tue – Sat: 10am – 6pm<br>Sun: 12pm – 4pm</p>
+                </div>
+            </div>
+
+            <div class="studio-links">
+                <h4>Explore</h4>
+                <ul>
+                    <li><a href="#">Shop Collection</a></li>
+                    <li><a href="#">Pottery Workshops</a></li>
+                    <li><a href="#">Our Journal</a></li>
+                    <li><a href="#">Wholesale</a></li>
+                </ul>
+            </div>
+
+            <div class="studio-social">
+                <h4>Stay Connected</h4>
+                <div class="social-icons">
+                    <a href="#" aria-label="Instagram">Instagram</a>
+                    <a href="#" aria-label="Pinterest">Pinterest</a>
+                </div>
+                <div class="contact-cta">
+                    <p>Have a question?</p>
+                    <a href="mailto:hello@potteryhouse.com" class="email-link">hello@potteryhouse.com</a>
+                </div>
+            </div>
+        </div>
+    
+        <div class="copyright-bar">
+            <p>&copy; 2026 THE POTTERY HOUSE. HANDCRAFTED WITH INTENT.</p>
+        </div>
+    </section>
+</body>
+</html>

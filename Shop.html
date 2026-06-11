@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+    <nav class="elegant-nav">
+        <div class="nav-container">
+            <div class="nav-utility">
+                <div class="search-box">
+                    <input type="text" placeholder="Search...">
+                    <span class="icon">🔍</span>
+                </div>
+                <div class="cart-icon">
+                    <span class="icon">🛒</span>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+
+            <div class="nav-logo">
+                <a href="index.html">THE POTTERY HOUSE</a>
+            </div>
+
+            <input type="checkbox" id="nav-check">
+            <label for="nav-check" class="nav-btn">
+                <span></span><span></span><span></span>
+            </label>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Shop.html">Shop</a></li>
+                <li><a href="pottery.html">Pottery Making</a></li>
+                <li><a href="Journal.html">Journal</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="collections-grid-section">
+    <h2 class="section-title">Collections</h2>
+    
+    <div class="collections-container">
+        <div class="collection-card">
+            <div class="card-image">
+                <img src="images/img1.jpg" alt="Clay Dates Tools">
+            </div>
+            <a href="pottery.html"><h3 class="card-title">Clay Dates</h3></a>
+        </div>
+
+        <div class="collection-card">
+            <div class="card-image">
+                <img src="images/p1.jpeg" alt="Déesse Collection Vases">
+            </div>
+            <a href="Collection.html"><h3 class="card-title">Pottery Collection</h3></a>
+        </div>
+
+        <div class="collection-card">
+            <div class="card-image">
+                <img src="images/img3.jpeg" alt="Pottery School Workspace">
+            </div>
+            <a href="PotterySchool.html"><h3 class="card-title">Pottery School</h3></a>
+        </div>
+    </div>
+</section>
+<section class="visit-studio reveal">
+    <div class="studio-grid">
+        <div class="studio-details">
+            <h2 class="footer-title">The Pottery House</h2>
+            <div class="detail-block">
+                <h4>Visit the Studio</h4>
+                <p>122 Coastal Ridge Way, Studio 4<br>Art District, CA 90210</p>
+            </div>
+            <div class="detail-block">
+                <h4>Hours</h4>
+                <p>Tue – Sat: 10am – 6pm<br>Sun: 12pm – 4pm</p>
+            </div>
+        </div>
+
+        <div class="studio-links">
+            <h4>Explore</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Shop.html">Shop</a></li>
+                <li><a href="pottery.html">Pottery Making</a></li>
+                <li><a href="Journal.html">Journal</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="studio-social">
+            <h4>Stay Connected</h4>
+            <div class="social-icons">
+                <a href="#" aria-label="Instagram">Instagram</a>
+                <a href="#" aria-label="Pinterest">Pinterest</a>
+            </div>
+            <div class="contact-cta">
+                <p>Have a question?</p>
+                <a href="mailto:hello@potteryhouse.com" class="email-link">hello@potteryhouse.com</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="copyright-bar">
+        <p>&copy; 2026 THE POTTERY HOUSE. HANDCRAFTED WITH INTENT.</p>
+    </div>
+</section>
+
+<div id="cart-drawer" class="cart-drawer">
+        <div class="drawer-header">
+            <h2>Your Cart</h2>
+            <button class="close-drawer" onclick="toggleCart()">✕</button>
+        </div>
+        
+        <div id="cart-items-container">
+            </div>
+
+        <div class="drawer-footer">
+            <div class="total-row">
+                <span>Total:</span>
+                <span id="cart-total-price">Rs. 0</span>
+            </div>
+            <button class="checkout-btn">Checkout</button>
+            <button class="clear-all-btn" onclick="clearCart()">Clear Entire Cart</button>
+        </div>
+    </div>
+    <div id="cart-overlay" onclick="toggleCart()"></div>
+
+
+<script src="js/shop.js"></script>
+
+
+</body>
+</html>

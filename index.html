@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/index.css">
+    <!-- <link rel="stylesheet" href="js/home.js"> -->
+</head>
+<body>
+    <nav class="elegant-nav">
+        <div class="nav-container">
+            <div class="nav-utility">
+                <div class="search-box">
+                    <input type="text" placeholder="Search...">
+                    <span class="icon">🔍</span>
+                </div>
+                <div class="cart-icon">
+                    <span class="icon">🛒</span>
+                    <span class="cart-count">0</span>
+                </div>
+            </div>
+
+            <div class="nav-logo">
+                <a href="index.html">THE POTTERY HOUSE</a>
+            </div>
+
+            <input type="checkbox" id="nav-check">
+            <label for="nav-check" class="nav-btn">
+                <span></span><span></span><span></span>
+            </label>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Shop.html">Shop</a></li>
+                <li><a href="pottery.html">Pottery Making</a></li>
+                <li><a href="Journal.html">Journal</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    <div class="pottery-section">
+        <h1 class="gradient-title">THE POTTERY HOUSE</h1>
+        <p class="emotional-article">
+            Pottery is a quiet dialogue between the soul and the earth, where raw clay is breathed into life by the warmth of human hands. 
+            It is the sacred art of finding balance on a spinning wheel, surrendering your work to the fire, and emerging with a vessel 
+            that carries the permanent fingerprint of its maker's spirit.
+        </p>
+        <a href="#" class="btn-pottery">Explore the Collection</a>
+    </div>
+    <section class="collection-container">
+        <header class="section-header">
+            <span class="eyebrow">The 2026 Series</span>
+            <h1> Pottery Collection</h1>
+            <p>Bridging ancient tradition and modern minimalism.</p>
+        </header>
+
+        <div class="card-row">
+            <div class="card"> 
+                <div class="image-wrapper">
+                    <img src="images/img4.jpeg" alt="Vase">
+                </div>
+                <div class="card-content">
+                    <span class="category">Hand-Thrown</span>
+                    <h3>Terracotta</h3>
+                    <p>Gracefully transforming humble earth into timeless art for the home.</p>
+                    <!-- <a href="#" class="elegant-link">View Details</a> -->
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="image-wrapper">
+                    <img src="images/img8.jpeg" alt="Bowl">
+                </div>
+                <div class="card-content">
+                    <span class="category">Sun-Baked</span>
+                    <h3>Delftware</h3>
+                    <p>A minimalist silhouette crafted with local clay and sun-baked textures.</p>
+                    <!-- <a href="#" class="elegant-link">View Details</a> -->
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="image-wrapper">
+                    <img src="images/img7.jpeg" alt="Pot">
+                </div>
+                <div class="card-content">
+                    <span class="category">Minimalist</span>
+                    <h3>Stoneware</h3>
+                    <p>Clean lines meet ancient techniques in this sophisticated kitchen essential.</p>
+                    <!-- <a href="#" class="elegant-link">View Details</a> -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+        <section class="story-block">
+        <div class="story-inner">
+            <div class="story-image-area">
+                <div class="image-frame">
+                    <img src="images/img1.jpg" alt="Artisan hands shaping clay">
+                    <div class="experience-badge">Est. 1984</div>
+                </div>
+            </div>
+        
+            <div class="story-content-area">
+                <span class="sub-label">The Heritage</span>
+                <h2>Molded by Time, <br>Perfected by Hands</h2>
+                <p class="lead-text">
+                    Every vessel in our collection begins as raw, iron-rich earth—sourced from the same coastal ridges that our ancestors mined centuries ago.
+                </p>
+                <p>
+                    Our pottery isn't just about utility; it's about the "slow craft" movement. In a world of digital noise, we return to the wheel. The rhythmic hum of the stone, the cooling touch of water, and the intense heat of the wood-fired kiln create a unique fingerprint on every piece. 
+                </p>
+                <p>
+                    We believe that the home should be a gallery of things that matter. Terracotta brings a sun-baked warmth that synthetic materials simply cannot mimic. It is living art that breathes with your space.
+                </p>
+                <div class="story-footer">
+                    <p>— The Artisan Collective</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="collection-section">
+        <div class="collection-header">
+            <h2>Featured collection</h2>
+            <a href="Collection.html" class="view-all">View All</a>
+        </div>
+
+        <div class="carousel-container">
+            <button class="nav-btn prev" aria-label="Previous slide">&#10229;</button>
+            <button class="nav-btn next" aria-label="Next slide">&#10230;</button>
+
+            <div class="product-grid">
+                <div class="product-item">
+                    <div class="product-image">
+                        <img src="images/pot1.jpeg" alt="Parizaad - Déesse Mug">
+                        <button class="quick-shop" onclick="addToCart('Parizaad Mug', 1650, 5)">Quick Shop</button>
+                        <button onclick="clearCart()" class="clear-btn">Empty All Pages Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <h3 class="product-title">Parizaad - Déesse Mug</h3>
+                        <p class="product-price">Rs. 1,650.00</p>
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-image">
+                        <img src="images/pot2.jpeg" alt="Fiona - Déesse Tumbler">
+                        <a href="Collection.html"><button class="quick-shop" onclick="addToCart('Parizaad Mug', 1650, 5)">Quick Shop</button></a>
+                        <button onclick="clearCart()" class="clear-btn">Empty All Pages Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <h3 class="product-title">Fiona - Déesse Tumbler</h3>
+                        <p class="product-price">Rs. 1,350.00</p>
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-image">
+                        <img src="images/pot3.jpeg" alt="Parizaad - Déesse Tumbler">
+                        <a href="Collection.html"><button class="quick-shop" onclick="addToCart('Parizaad Mug', 1650, 5)">Quick Shop</button></a>
+                        <button onclick="clearCart()" class="clear-btn">Empty All Pages Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <h3 class="product-title">Parizaad - Déesse Tumbler</h3>
+                        <p class="product-price">Rs. 1,350.00</p>
+                    </div>
+                </div>
+
+                <div class="product-item">
+                    <div class="product-image">
+                        <img src="images/pot4.jpeg" alt="Parizaad - Déesse Vase">
+                        <a href="Collection.html"><button class="quick-shop" onclick="addToCart('Parizaad Mug', 1650, 5)">Quick Shop</button></a>
+                        <button onclick="clearCart()" class="clear-btn">Empty All Pages Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <h3 class="product-title">Parizaad - Déesse Vase</h3>
+                        <p class="product-price">Rs. 5,850.00</p>
+                    </div>
+                </div>
+                <div class="product-item">
+                    <div class="product-image">
+                        <img src="images/pt1.jpeg" alt="Parizaad - Déesse Vase">
+                        <a href="Collection.html"><button class="quick-shop" onclick="addToCart('Parizaad Mug', 1650, 5)">Quick Shop</button></a>
+                        <button onclick="clearCart()" class="clear-btn">Empty All Pages Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <h3 class="product-title">Parizaad - Déesse Vase</h3>
+                        <p class="product-price">Rs. 5,850.00</p>
+                    </div>
+                </div>
+                <div class="product-item">
+                    <div class="product-image">
+                        <img src="images/pt2.jpeg" alt="Parizaad - Déesse Vase">
+                        <a href="Collection.html"><button class="quick-shop" onclick="addToCart('Parizaad Mug', 1650, 5)">Quick Shop</button></a>
+                        <button onclick="clearCart()" class="clear-btn">Empty All Pages Cart</button>
+                    </div>
+                    <div class="product-details">
+                        <h3 class="product-title">Parizaad - Déesse Vase</h3>
+                        <p class="product-price">Rs. 5,850.00</p>
+                    </div>
+                </div>
+                <div class="product-item">
+                    <div class="product-image">
+                        <img src="images/pt3.jpeg" alt="Parizaad - Déesse Vase">
+                        <a href="Collection.html"><button class="quick-shop" onclick="addToCart('Parizaad Mug', 1650, 5)">Quick Shop</button></a>
+                        <button onclick="clearCart()" class="clear-btn">Empty All Pages Cart</button>
+
+                    </div>
+                    <div class="product-details">
+                        <h3 class="product-title">Parizaad - Déesse Vase</h3>
+                        <p class="product-price">Rs. 5,850.00</p>
+                    </div>
+                </div>
+                <div class="product-item">
+                    <div class="product-image">
+                        <img src="images/pt4.jpeg" alt="Parizaad - Déesse Vase">
+                        <a href="Collection.html"><button class="quick-shop" onclick="addToCart('Parizaad Mug', 1650, 5)">Quick Shop</button></a>
+                        <button onclick="clearCart()" class="clear-btn">Empty All Pages Cart</button>
+
+                    </div>
+                    <div class="product-details">
+                        <h3 class="product-title">Parizaad - Déesse Vase</h3>
+                        <p class="product-price">Rs. 5,850.00</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="journal-testimonial">
+        <div class="journal-container">
+            <div class="journal-sidebar">
+                <span class="year-stamp">2020 — 2021</span>
+                <div class="line-path"></div>
+            </div>
+
+            <div class="journal-body">
+                <h2 class="journal-title">A Journey to the Wheel</h2>
+            
+                <div class="story-segment">
+                    <p class="highlight-text">"I immensely enjoyed her teaching style and pacing..."</p>
+                    <p>It started with an online pottery jam back in 2020. By 2021, when Gauri opened her private studio, I knew I had to be there. I was lucky enough to secure a spot in that second batch.</p>
+                </div>
+
+                <div class="vibe-check">
+                    <div class="vibe-item">
+                        <strong>Methodical & Scientific</strong>
+                        <span>The teaching style</span>
+                    </div>
+                    <div class="vibe-item">
+                        <strong>Immersive Atmosphere</strong>
+                        <span>Great taste in music</span>
+                    </div>
+                </div>
+
+                <div class="journal-footer">
+                    <p class="recommendation">100% recommended for anyone wanting to learn from the best.</p>
+                    <span class="author">— Esha Bhoon</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+<section class="visit-studio reveal">
+    <div class="studio-grid">
+        <div class="studio-details">
+            <h2 class="footer-title">The Pottery House</h2>
+            <div class="detail-block">
+                <h4>Visit the Studio</h4>
+                <p>122 Coastal Ridge Way, Studio 4<br>Art District, CA 90210</p>
+            </div>
+            <div class="detail-block">
+                <h4>Hours</h4>
+                <p>Tue – Sat: 10am – 6pm<br>Sun: 12pm – 4pm</p>
+            </div>
+        </div>
+
+        <div class="studio-links">
+            <h4>Explore</h4>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="Shop.html">Shop</a></li>
+                <li><a href="pottery.html">Pottery Making</a></li>
+                <li><a href="Journal.html">Journal</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="Contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="studio-social">
+            <h4>Stay Connected</h4>
+            <div class="social-icons">
+                <a href="#" aria-label="Instagram">Instagram</a>
+                <a href="#" aria-label="Pinterest">Pinterest</a>
+            </div>
+            <div class="contact-cta">
+                <p>Have a question?</p>
+                <a href="mailto:hello@potteryhouse.com" class="email-link">hello@potteryhouse.com</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="copyright-bar">
+        <p>&copy; 2026 THE POTTERY HOUSE. HANDCRAFTED WITH INTENT.</p>
+    </div>
+</section>
+
+
+<div id="cart-drawer" class="cart-drawer">
+        <div class="drawer-header">
+            <h2>Your Cart</h2>
+            <button class="close-drawer" onclick="toggleCart()">✕</button>
+        </div>
+        
+        <div id="cart-items-container">
+            </div>
+
+        <div class="drawer-footer">
+            <div class="total-row">
+                <span>Total:</span>
+                <span id="cart-total-price">Rs. 0</span>
+            </div>
+            <button class="checkout-btn">Checkout</button>
+            <button class="clear-all-btn" onclick="clearCart()">Clear Entire Cart</button>
+        </div>
+    </div>
+    <div id="cart-overlay" onclick="toggleCart()"></div>
+
+<script src="js/index.js"></script>
+
+ 
+
+
+
+
+</body>
+</html>

@@ -1,0 +1,157 @@
+*{
+    padding: 0px;
+    margin: 0px;
+}
+body{
+    background-image: linear-gradient(to right,#DAE2F8,#D6A4A4);
+}
+
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;1,400&family=Inter:wght@300;400&display=swap');
+
+:root {
+    --clay: #4a4540;
+    --terracotta: #a67c52;
+    --linen: #fdfbf9;
+}
+
+/* 1. Sticky Navigation Wrapper */
+.elegant-nav {
+    position: -webkit-sticky;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    /* background-color: rgba(253, 251, 249, 0.95); Semi-transparent linen */
+    backdrop-filter: blur(10px); /* Elegant blur effect */
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    padding: 1.5rem 0;
+    transition: all 0.3s ease;
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* 2. Logo Styling */
+.nav-logo {
+    margin-bottom: 1.5rem;
+}
+
+.nav-logo a {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    letter-spacing: 0.4rem;
+    color: var(--clay);
+    text-decoration: none;
+    font-style: italic;
+}
+
+/* 3. Navigation Links */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 2.5rem;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--clay);
+    font-family: 'Inter', sans-serif;
+    font-size: 0.85rem;
+    letter-spacing: 0.1rem;
+    text-transform: uppercase;
+    position: relative;
+    padding-bottom: 5px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 1px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--terracotta);
+    transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after { width: 100%; }
+.nav-links a:hover { color: var(--terracotta); }
+
+/* 4. Utility (Search/Cart) */
+.nav-utility {
+    position: absolute;
+    right: 20px;
+    top: 5px;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.search-box {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.search-box input {
+    border: none;
+    background: transparent;
+    outline: none;
+    font-size: 0.8rem;
+    width: 0; /* Hidden by default, grows on hover */
+    transition: width 0.4s ease;
+}
+
+.search-box:hover input { width: 120px; }
+
+.cart-icon { position: relative; cursor: pointer; }
+.cart-count {
+    position: absolute;
+    top: -10px;
+    right: -10px;
+    background: var(--terracotta);
+    color: black;
+    font-size: 0.6rem;
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* 5. Responsive Mobile Menu */
+#nav-check { display: none; }
+.nav-btn { display: none; }
+
+@media (max-width: 768px) {
+    .nav-btn {
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        position: absolute;
+        left: 20px;
+        top: 10px;
+    }
+    .nav-btn span { width: 20px; height: 2px; background: var(--clay); }
+    
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        padding: 2rem 0;
+    }
+    
+    #nav-check:checked ~ .nav-links { display: flex; }
+    .nav-logo a { font-size: 1.4rem; }
+}
